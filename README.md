@@ -5,7 +5,7 @@
 I used Python to analyze sentiment in social media posts about eating disorders and visualize historical prevalence across selected countries. The project shows how I worked with two datasets, tested research hypotheses, and adapted the analysis when the data available could only answer part of the original question.
 
 - **Methods:** Data cleaning, exploratory analysis, VADER sentiment scoring, geospatial visualization, and hypothesis testing.
-- **Key finding:** The tests did not detect statistically significant relationships in the comparisons I ran. Sparse location data in the social media dataset limited the comparisons I could make.
+- **Key finding:** The project produced a sentiment summary and historical prevalence maps. Sparse location data limited geographic comparisons, so I present these as separate exploratory analyses. The follower-group comparison needs to be rerun before drawing a conclusion about sentiment differences.
 - **Project materials:** The Jupyter notebook contains the analysis, and the slide deck summarizes the findings. Data sources and visualizations appear below.
 
 Background:
@@ -69,7 +69,9 @@ Tweet & Sentiment Analysis:
 
 Conclusion:
 
-Even though a surprise, I failed to reject any of the null hypotheses as there was not any significant relationship between the respective variables.  Possible future analysis could include the use of more recent prevalence data and correlation between sentiment and male/female prevalence rates.
+I used Python to summarize sentiment in social media posts about eating disorders and map historical prevalence across selected countries. Few posts had usable location data, so I present the sentiment analysis and prevalence maps as separate exploratory findings. I would rerun the follower-group comparison before drawing conclusions about whether sentiment differs by audience size.
+
+For a follow-up study, I would use more recent prevalence data and look for social media data that can be matched by geography and time. With that alignment, I could explore whether patterns differ when prevalence is reported separately for males and females.
 
 Resources:
 
