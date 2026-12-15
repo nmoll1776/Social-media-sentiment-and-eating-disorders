@@ -1,6 +1,12 @@
-# Practicum-2 Regis University - MSDS 696 - Nick Molliconi
+# Social Media Sentiment and Eating Disorder Prevalence
 
-Social Media & Eating Disorders: Measured through Sentiment and Correlation Analysis
+**Nick Molliconi | Regis University MS in Data Science | Final Practicum**
+
+I used Python to analyze sentiment in social media posts about eating disorders and visualize historical prevalence across selected countries. The project shows how I worked with two datasets, tested research hypotheses, and adapted the analysis when the data available could only answer part of the original question.
+
+- **Methods:** Data cleaning, exploratory analysis, VADER sentiment scoring, geospatial visualization, and hypothesis testing.
+- **Key finding:** The tests did not detect statistically significant relationships in the comparisons I ran. Sparse location data in the social media dataset limited the comparisons I could make.
+- **Project materials:** The Jupyter notebook contains the analysis, and the slide deck summarizes the findings. Data sources and visualizations appear below.
 
 Background:
 
